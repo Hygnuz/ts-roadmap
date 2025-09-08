@@ -1,0 +1,123 @@
+Title,Body,Labels,Status,Milestone
+"Semana 1 — Fundamentos JS/TS (variáveis, loops, funções)","**Objetivo:** Fundamentos JS/TS (variáveis, loops, funções)
+
+**Definição de Pronto (DoD):**
+- FizzBuzz em TS
+- 2 katas simples com tipos
+- Projeto compila
+- ESLint/Prettier ok","Fundamentos,Semana 1",To Do,Semana 1
+"Semana 2 — TypeScript básico (tipos, arrays, objetos)","**Objetivo:** TypeScript básico (tipos, arrays, objetos)
+
+**Definição de Pronto (DoD):**
+- Modelos `User` e `Product`
+- 3 funções puras com testes","Fundamentos,Semana 2",To Do,Semana 2
+Semana 3 — Node.js + npm + CLI simples em TS,"**Objetivo:** Node.js + npm + CLI simples em TS
+
+**Definição de Pronto (DoD):**
+- CLI lê CSV/JSON e gera relatório
+- Empacotado com `tsup`/`esbuild`","Projeto,Semana 3",To Do,Semana 3
+"Semana 4 — TS avançado (Interfaces, Generics, Union Types)","**Objetivo:** TS avançado (Interfaces, Generics, Union Types)
+
+**Definição de Pronto (DoD):**
+- Repositório genérico in-memory
+- 5 testes cobrindo generics e unions","Fundamentos,Semana 4",To Do,Semana 4
+Semana 5 — CRUD em memória (mini API fake),"**Objetivo:** CRUD em memória (mini API fake)
+
+**Definição de Pronto (DoD):**
+- Rotas CRUD `users`
+- Validação com Zod
+- CI (lint+test)","Projeto,Semana 5",To Do,Semana 5
+"Semana 6 — Express com TS (rotas, middlewares)","**Objetivo:** Express com TS (rotas, middlewares)
+
+**Definição de Pronto (DoD):**
+- Middlewares (logger, erro)
+- OpenAPI/Swagger básico
+- Integração com Supertest","Backend,Semana 6",To Do,Semana 6
+Semana 7 — PostgreSQL + Prisma,"**Objetivo:** PostgreSQL + Prisma
+
+**Definição de Pronto (DoD):**
+- `schema.prisma`
+- Migrações + seed
+- Rotas usando Prisma","Backend,Semana 7",To Do,Semana 7
+Semana 8 — Autenticação JWT,"**Objetivo:** Autenticação JWT
+
+**Definição de Pronto (DoD):**
+- Registro/login
+- Access + refresh
+- RBAC simples","Backend,Semana 8",To Do,Semana 8
+"Semana 9 — React com TS (props, hooks, estado)","**Objetivo:** React com TS (props, hooks, estado)
+
+**Definição de Pronto (DoD):**
+- App com 3 telas
+- 2 hooks custom
+- Estado global leve","Frontend,Semana 9",To Do,Semana 9
+"Semana 10 — Next.js (App Router, server components)","**Objetivo:** Next.js (App Router, server components)
+
+**Definição de Pronto (DoD):**
+- Route Handlers
+- estados `loading/error`
+- Metadados","Frontend,Semana 10",To Do,Semana 10
+Semana 11 — Tailwind CSS,"**Objetivo:** Tailwind CSS
+
+**Definição de Pronto (DoD):**
+- Design system mínimo (Button, Input, Card, Modal)
+- Acessibilidade básica","Frontend,Semana 11",To Do,Semana 11
+Semana 12 — Dashboard consumindo API,"**Objetivo:** Dashboard consumindo API
+
+**Definição de Pronto (DoD):**
+- Gráficos
+- Paginação e filtros
+- Tratamento de erros","Projeto,Semana 12",To Do,Semana 12
+"Semana 13 — Integração front–back (fetch/axios, React Query)","**Objetivo:** Integração front–back (fetch/axios, React Query)
+
+**Definição de Pronto (DoD):**
+- Cache e invalidation
+- Optimistic update
+- Skeletons/Loaders","Fullstack,Semana 13",To Do,Semana 13
+Semana 14 — NextAuth.js (autenticação fullstack),"**Objetivo:** NextAuth.js (autenticação fullstack)
+
+**Definição de Pronto (DoD):**
+- Credenciais + 1 OAuth
+- Sessão server/client
+- Guardas de rota","Fullstack,Semana 14",To Do,Semana 14
+Semana 15 — Upload de arquivos (S3/Cloudinary),"**Objetivo:** Upload de arquivos (S3/Cloudinary)
+
+**Definição de Pronto (DoD):**
+- Upload assinado
+- Validação tipo/tamanho
+- Preview/remoção","Fullstack,Semana 15",To Do,Semana 15
+Semana 16 — Integração IA (Vercel AI SDK / LangChain.js),"**Objetivo:** Integração IA (Vercel AI SDK / LangChain.js)
+
+**Definição de Pronto (DoD):**
+- Feature pequena de IA
+- Limite de tokens
+- Loading adequado","IA,Semana 16",To Do,Semana 16
+Semana 17 — Testes (Jest/Vitest),"**Objetivo:** Testes (Jest/Vitest)
+
+**Definição de Pronto (DoD):**
+- Aumentar cobertura do core
+- e2e (Playwright) fluxo-chave","Backend,Semana 17",To Do,Semana 17
+Semana 18 — Docker básico + GitHub Actions,"**Objetivo:** Docker básico + GitHub Actions
+
+**Definição de Pronto (DoD):**
+- Dockerfile web+api
+- docker-compose com Postgres
+- Pipeline build/test cacheado","Deploy,Semana 18",To Do,Semana 18
+Semana 19 — Deploy (Vercel + Railway + Supabase),"**Objetivo:** Deploy (Vercel + Railway + Supabase)
+
+**Definição de Pronto (DoD):**
+- Deploy web/api/db
+- Variáveis de ambiente seguras
+- Checklist pós-deploy","Deploy,Semana 19",To Do,Semana 19
+Semana 20 — Projeto Final: SaaS completo em produção,"**Objetivo:** Projeto Final: SaaS completo em produção
+
+**Definição de Pronto (DoD):**
+- Domínio + landing
+- Onboarding
+- (Opcional) Billing Stripe
+- Monitoração básica
+- README e vídeo demo","Projeto,Semana 20",To Do,Semana 20
+Setup: Repo + ESLint + Prettier + tsconfig + scripts,"Crie o repositório, configure lint/format, tsconfig e scripts npm (`dev`, `build`, `test`).","Infra,Setup",To Do,Infra
+CI básico no GitHub Actions (lint + test),"Workflow que roda `npm ci`, `lint` e `test` a cada push e PR.","Infra,CI",To Do,Infra
+Docs: README + TIL (Today I Learned),README com visão geral + sessão TIL atualizada semanalmente.,Docs,To Do,Infra
+Observabilidade básica,Logger estruturado (pino) + tratador de erros padrão nas rotas.,"Backend,DX",To Do,Infra
